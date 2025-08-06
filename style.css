@@ -1,0 +1,65 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root{
+    --font01: 'Inter';
+    --cor00: white;
+    --cor01: #2142A6;
+    --cor02: #1C418C;
+    --cor03: #1C388C;
+    --cor04: #0D1940;
+    --cor05: #171626;
+    --cor06: black;
+}
+
+*{
+    margin: 0; /* nenhum espaçamento inicial  */
+    padding: 0;
+    font-family: var(--font01), sans-serif;
+}
+
+body{
+    height: 100vh;
+    background: linear-gradient(120deg, var(--cor01), var(--cor04)); /* 120deg significa 120 graus */
+    display: flex; /* elementos ficam um do lado do outro e centralizado */
+    align-items: center; /* alinha no centro verticalmente */
+    justify-content: center; /* alinha no centro horizontalmente */
+}
+
+.relogio{
+    display: flex;
+    align-items: center;
+    justify-content: space-around; /* dá um espaçamento entre os elementos */
+    height: 300px;
+    width: 700px;
+    background: #2142a68e;
+    border-radius: 20px;
+    box-shadow: 0px 8px 10px rgba(0,0,0, .5);
+}
+
+.relogio div{
+    height: 170px;
+    width: 150px;
+    display: flex;
+    flex-direction: column; /* isso faz com que o elemento fique embaixo do outro. exemplo: 00 minutos, 00 fica na parte superior e minutos fica na parte superior */
+    align-items: center;
+    justify-content: center;
+    color: var(--cor00);
+    background-color: var(--cor05);
+    border-radius: 20px;
+    box-shadow: 5px 5px 15px rgba(0,0,0, .7);
+    border: 7px;
+    letter-spacing: 3px; /* espaçamento entre as letras */
+}
+
+.relogio span{
+    font-weight: bolder;
+    font-size: 60px;
+}
+
+.relogio span.tempo{
+    font-size: 15px;
+}
+
+
